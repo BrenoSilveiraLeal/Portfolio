@@ -94,7 +94,7 @@ export const resumeEn: Resume = {
   ],
 
   education: [
-    { title: 'Postgraduate Program in Full Stack Development', org: 'PUC-Rio, Brazil', period: 'Starts Feb 2, 2027 (9 months)' },
+    { title: 'Postgraduate Program in Full Stack Development', org: 'PUC-Rio, Brazil', period: 'Feb 2027 – Nov 2027 (in progress)' },
     { title: 'B.Sc. in Computer Science', org: 'UNIFESO – Centro Universitário Serra dos Órgãos, Brazil', period: '2023 – 2026 (completed)' },
     { title: 'Computer Technician (technical degree)', org: 'FAETEC, Brazil', period: '2023' },
   ],

@@ -97,7 +97,7 @@ export const resume = {
   ],
 
   education: [
-    { title: 'Pós-graduação em Desenvolvimento Full Stack', org: 'PUC-Rio', period: 'Início em 02/02/2027 (9 meses)' },
+    { title: 'Pós-graduação em Desenvolvimento Full Stack', org: 'PUC-Rio', period: 'Fev 2027 – Nov 2027 (em andamento)' },
     { title: 'Bacharelado em Ciência da Computação', org: 'UNIFESO – Centro Universitário Serra dos Órgãos', period: '2023 – 2026 (concluído)' },
     { title: 'Técnico em Informática', org: 'FAETEC', period: '2023' },
   ],
