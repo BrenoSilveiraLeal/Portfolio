@@ -23,7 +23,7 @@ export const resumeEn: Resume = {
     { group: 'Front-end', items: 'React, Next.js, responsive design, UX/UI' },
     { group: 'Back-end & APIs', items: 'Node.js, FastAPI, REST APIs, authentication, integrations, SQLAlchemy' },
     { group: 'Databases', items: 'PostgreSQL, Supabase, SQLite' },
-    { group: 'AI & automation', items: 'Generative AI (Claude, ChatGPT, Gemini), prompt engineering, AI agents, chatbots' },
+    { group: 'AI & automation', items: 'Generative AI (Claude, Codex, Gemini), prompt engineering, AI agents, chatbots' },
     { group: 'Tools', items: 'Git, GitHub, Vercel, VS Code' },
     { group: 'Support', items: 'Troubleshooting, computer networks, software installation and configuration' },
   ],

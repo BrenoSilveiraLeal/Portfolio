@@ -26,7 +26,7 @@ export const resume = {
     { group: 'Front-end', items: 'React, Next.js, design responsivo, UX/UI' },
     { group: 'Back-end e APIs', items: 'Node.js, FastAPI, APIs REST, autenticação, integrações, SQLAlchemy' },
     { group: 'Banco de dados', items: 'PostgreSQL, Supabase, SQLite' },
-    { group: 'IA e automação', items: 'IA generativa (Claude, ChatGPT, Gemini), engenharia de prompt, agentes de IA, chatbots' },
+    { group: 'IA e automação', items: 'IA generativa (Claude, Codex, Gemini), engenharia de prompt, agentes de IA, chatbots' },
     { group: 'Ferramentas', items: 'Git, GitHub, Vercel, VS Code' },
     { group: 'Suporte', items: 'Troubleshooting, redes de computadores, instalação e configuração de software' },
   ],
