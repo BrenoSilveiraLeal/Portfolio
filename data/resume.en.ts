@@ -6,7 +6,7 @@ export const resumeEn: Resume = {
   name: 'Breno Silveira Leal',
   role: 'Full Stack Developer | AI & Automation',
   contact: [
-    'Teresópolis, RJ, Brazil – open to remote work (UTC-3)',
+    'Teresópolis, RJ, Brazil – open to remote and hybrid work (UTC-3)',
     '+55 21 97354-9107',
     'brenosilveiraleal@gmail.com',
   ],
@@ -16,7 +16,7 @@ export const resumeEn: Resume = {
     { label: 'GitHub', value: 'github.com/BrenoSilveiraLeal', href: 'https://github.com/BrenoSilveiraLeal' },
   ],
 
-  summary: 'Full Stack Developer with a B.Sc. in Computer Science (UNIFESO, Brazil) and hands-on experience in web development, applied AI and technology education. I build complete applications — interface, back end, database and deployment — with TypeScript, React, Next.js, Python, FastAPI, PostgreSQL and Supabase, using generative AI and AI coding tools to ship faster and automate processes. 15 projects published in my portfolio and 3 university hackathons. Starting a postgraduate program in Full Stack Development at PUC-Rio in February 2027. Looking for Full Stack, Front-end, AI & Automation or Implementation/Support roles, remote.',
+  summary: 'Full Stack Developer with a B.Sc. in Computer Science (UNIFESO, Brazil) and hands-on experience in web development, applied AI and technology education. I build complete applications — interface, back end, database and deployment — with TypeScript, React, Next.js, Python, FastAPI, PostgreSQL and Supabase, using generative AI and AI coding tools to ship faster and automate processes. 15 projects published in my portfolio and 3 university hackathons. Starting a postgraduate program in Full Stack Development at PUC-Rio in February 2027. Looking for Full Stack, Front-end, AI & Automation or Implementation/Support roles.',
 
   skills: [
     { group: 'Languages', items: 'TypeScript, JavaScript, Python, SQL, HTML5, CSS3' },
