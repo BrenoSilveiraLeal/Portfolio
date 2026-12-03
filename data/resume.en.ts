@@ -16,7 +16,7 @@ export const resumeEn: Resume = {
     { label: 'GitHub', value: 'github.com/BrenoSilveiraLeal', href: 'https://github.com/BrenoSilveiraLeal' },
   ],
 
-  summary: 'Full Stack Developer with a B.Sc. in Computer Science (UNIFESO, Brazil) and hands-on experience in web development, applied AI and technology education. I build complete applications — interface, back end, database and deployment — with TypeScript, React, Next.js, Python, FastAPI, PostgreSQL and Supabase, using generative AI and AI coding tools to ship faster and automate processes. 15 projects published in my portfolio and 3 university hackathons. Looking for Full Stack, Front-end, AI & Automation or Implementation/Support roles, remote.',
+  summary: 'Full Stack Developer with a B.Sc. in Computer Science (UNIFESO, Brazil) and hands-on experience in web development, applied AI and technology education. I build complete applications — interface, back end, database and deployment — with TypeScript, React, Next.js, Python, FastAPI, PostgreSQL and Supabase, using generative AI and AI coding tools to ship faster and automate processes. 15 projects published in my portfolio and 3 university hackathons. Starting a postgraduate program in Full Stack Development at PUC-Rio in February 2027. Looking for Full Stack, Front-end, AI & Automation or Implementation/Support roles, remote.',
 
   skills: [
     { group: 'Languages', items: 'TypeScript, JavaScript, Python, SQL, HTML5, CSS3' },
@@ -94,15 +94,17 @@ export const resumeEn: Resume = {
   ],
 
   education: [
+    { title: 'Postgraduate Program in Full Stack Development', org: 'PUC-Rio, Brazil', period: 'Starts Feb 2, 2027 (9 months)' },
     { title: 'B.Sc. in Computer Science', org: 'UNIFESO – Centro Universitário Serra dos Órgãos, Brazil', period: '2023 – 2026 (completed)' },
     { title: 'Computer Technician (technical degree)', org: 'FAETEC, Brazil', period: '2023' },
   ],
 
   courses: [
     'Dev Immersion with Google Gemini, 10th edition – Alura (2025)',
-    'Python Course – Santander Open Academy (in progress)',
-    'Cursor with Python: AI-assisted development – Santander Open Academy (in progress)',
-    'Master AI with Gemini – Santander Open Academy (in progress)',
+    'Introduction to Python Programming – Santander Open Academy (Dec 2026, 8 h)',
+    'Cursor with Python: AI-assisted development – Santander Open Academy (Dec 2026, 8 h)',
+    'Responsible Prompting: Maximizing AI in Your Business – Santander Open Academy (Dec 2026, 8 h)',
+    'Master AI with Gemini – Santander Open Academy (Dec 2026, 2 h)',
     'Santander Bootcamp 2023 – Fullstack Java + Angular – DIO / Santander (2023)',
     'LGPD (Brazilian data protection law) Fundamentals – Santander (2023)',
     'C# Systems Programmer – FAETEC (2023)',

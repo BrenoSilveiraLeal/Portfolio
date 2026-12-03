@@ -19,7 +19,7 @@ export const resume = {
     { label: 'GitHub', value: 'github.com/BrenoSilveiraLeal', href: 'https://github.com/BrenoSilveiraLeal' },
   ],
 
-  summary: 'Desenvolvedor Full Stack graduado em Ciência da Computação (UNIFESO), com experiência em desenvolvimento web, IA aplicada e educação tecnológica. Desenvolvo aplicações completas — interface, back-end, banco de dados e deploy — com TypeScript, React, Next.js, Python, FastAPI, PostgreSQL e Supabase, usando IA generativa para acelerar entregas e automatizar processos. 15 projetos publicados no portfólio e 3 hackathons universitários. Busco vagas de Desenvolvedor Full Stack, Front-end, IA & Automação ou Implementação/Suporte de sistemas.',
+  summary: 'Desenvolvedor Full Stack graduado em Ciência da Computação (UNIFESO), com experiência em desenvolvimento web, IA aplicada e educação tecnológica. Desenvolvo aplicações completas — interface, back-end, banco de dados e deploy — com TypeScript, React, Next.js, Python, FastAPI, PostgreSQL e Supabase, usando IA generativa para acelerar entregas e automatizar processos. 15 projetos publicados no portfólio e 3 hackathons universitários. Pós-graduação em Desenvolvimento Full Stack na PUC-Rio com início em fevereiro de 2027. Busco vagas de Desenvolvedor Full Stack, Front-end, IA & Automação ou Implementação/Suporte de sistemas.',
 
   skills: [
     { group: 'Linguagens', items: 'TypeScript, JavaScript, Python, SQL, HTML5, CSS3' },
@@ -97,15 +97,17 @@ export const resume = {
   ],
 
   education: [
+    { title: 'Pós-graduação em Desenvolvimento Full Stack', org: 'PUC-Rio', period: 'Início em 02/02/2027 (9 meses)' },
     { title: 'Bacharelado em Ciência da Computação', org: 'UNIFESO – Centro Universitário Serra dos Órgãos', period: '2023 – 2026 (concluído)' },
     { title: 'Técnico em Informática', org: 'FAETEC', period: '2023' },
   ],
 
   courses: [
     'Imersão Dev com Google Gemini, 10ª edição – Alura (2025)',
-    'Curso de Python – Santander Open Academy (em andamento)',
-    'Cursor com Python: Desenvolvimento inteligente com IA – Santander Open Academy (em andamento)',
-    'Domine IA com Gemini – Santander Open Academy (em andamento)',
+    'Introdução à programação com Python – Santander Open Academy (dez/2026, 8 h)',
+    'Cursor com Python: Desenvolvimento inteligente com IA – Santander Open Academy (dez/2026, 8 h)',
+    'Prompting Responsável: Maximizar a IA no seu negócio – Santander Open Academy (dez/2026, 8 h)',
+    'Domine a IA com Gemini – Santander Open Academy (dez/2026, 2 h)',
     'Santander Bootcamp 2023 – Fullstack Java + Angular – DIO / Santander (2023)',
     'Fundamentos de LGPD – Santander (2023)',
     'Programador de Sistemas C# – FAETEC (2023)',
