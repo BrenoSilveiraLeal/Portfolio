@@ -104,10 +104,10 @@ export const resume = {
 
   courses: [
     'Imersão Dev com Google Gemini, 10ª edição – Alura (2025)',
-    'Introdução à programação com Python – Santander Open Academy (dez/2026, 8 h)',
-    'Cursor com Python: Desenvolvimento inteligente com IA – Santander Open Academy (dez/2026, 8 h)',
-    'Prompting Responsável: Maximizar a IA no seu negócio – Santander Open Academy (dez/2026, 8 h)',
-    'Domine a IA com Gemini – Santander Open Academy (dez/2026, 2 h)',
+    'Introdução à programação com Python – Santander Open Academy (2025)',
+    'Cursor com Python: Desenvolvimento inteligente com IA – Santander Open Academy (2025)',
+    'Prompting Responsável: Maximizar a IA no seu negócio – Santander Open Academy (2025)',
+    'Domine a IA com Gemini – Santander Open Academy (2025)',
     'Santander Bootcamp 2023 – Fullstack Java + Angular – DIO / Santander (2023)',
     'Fundamentos de LGPD – Santander (2023)',
     'Programador de Sistemas C# – FAETEC (2023)',
